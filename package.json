@@ -1,0 +1,28 @@
+{
+  "name": "pdf-table-excel-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI to preflight PDF documents before Excel (.xlsx) table extraction: detects selectable text operators, raster-only pages needing OCR, font CMaps, embedded attachments, and encryption.",
+  "type": "module",
+  "bin": {
+    "pdf-table-excel-audit": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test.mjs"
+  },
+  "keywords": [
+    "pdf",
+    "excel",
+    "xlsx",
+    "table-extraction",
+    "accounting",
+    "finance",
+    "audit",
+    "cli"
+  ],
+  "author": "PDFFields (https://www.pdffields.com)",
+  "license": "MIT",
+  "homepage": "https://www.pdffields.com/pdf-to-excel",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
